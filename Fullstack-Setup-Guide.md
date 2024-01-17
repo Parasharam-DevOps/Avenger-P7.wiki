@@ -99,6 +99,8 @@ Before you initiate the setup, ensure that the following tools are installed wit
 
 # Architecture
 
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/57b0df34-d415-4c50-abc2-240add12e423)
+
 
 
 ***
