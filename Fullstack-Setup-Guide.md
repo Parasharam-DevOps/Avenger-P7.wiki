@@ -1,4 +1,4 @@
-<!-- OT Microservices Full Stack Setup Guide -->
+# OT Microservices Full Stack Setup Guide
 
 | **Author** | **Created On** | **Last Updated** | **Document Version** |
 | ---------- | -------------- | ---------------- | -------------------- |
@@ -6,40 +6,37 @@
 | **Parasharam Desai** | 14-01-2024 | 17-01-2024 | V1 |
 
 ***
-
-<!-- Agenda -->
 # Agenda
 
-### 1. <a href="#introduction">Introduction</a>
+### 1. Introduction
 
-### 2. <a href="#prerequisites">Prerequisites</a>
+### 2. Prerequisites
 
-### 3. <a href="#system-requirements">System Requirements</a>
+### 3. System Requirements
 
-### 4. <a href="#runtime-prerequisites">Runtime Prerequisites</a>
+### 4. Runtime Prerequisites
 
-### 5. <a href="#important-ports">Important Ports</a>
+### 5. Important Ports
                                                                  
-### 6. <a href="#architecture">Architecture</a>
+### 6. Architecture
 
-### 7. <a href="#full-stack-setup">Full Stack Setup</a>
+### 7. Full Stack Setup
 
-### 8. <a href="#integration-with-backend">Integration With Backend</a>
+### 8. Integration With Backend
 
-### 9. <a href="#error-handling">Error Handling</a>
+### 9. Error Handling
 
-### 10. <a href="#faqs">FAQs</a>
+### 10. FAQs
 
-### 11. <a href="#conclusion">Conclusion</a>
+### 11. Conclusion
 
-### 12. <a href="#contact-information">Contact Information</a>
+### 12. Contact Information
 
-### 13. <a href="#reference">Reference</a>
+### 13. Reference
 
 ***
 
-<!-- Introduction -->
-# Introduction {#introduction}
+# Introduction
 
 "Our OT microservices full stack setup is crafted with a modern and modular architecture, prioritizing scalability and efficiency. The system features dedicated APIs for managing employees (**Employee**), salaries (**Salary**), and attendance(**Attendance**), ensuring precision in workforce-related processes.
 
@@ -48,25 +45,22 @@ At the heart of our system lies **PostgreSQL**, a reliable database renowned for
 This combination of technologies forms the backbone of our microservices, delivering a solution that meets the demands of various industries, including manufacturing, energy, and utilities."
 
 ***
-
-<!-- Prerequisites -->
-# Prerequisites {#prerequisites}
+# Prerequisites
 
 Before you proceed with the setup, make sure you have reviewed the following documentation:
 
 | **APIs/Software** | **Link** |
 | ----------------- | -------- |
-| Attendance API | <a href="https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Attendance_API.md">Attendance API Documentation</a> |
-| Salary API | <a href="https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Salary_API.md">Salary API Documentation</a> |
-| Employee API | <a href="https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Employee_API.md">Employee API Documentation</a> |
-| Redis Link | <a href="https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/Redis.md">Redis Documentation</a> |
-| ScyllaDB Link | <a href="https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/ScyllaDB.md">ScyllaDB Documentation</a> |
-| PostgreSQL Link | <a href="https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/PostgresSQL.md">PostgreSQL Documentation</a> |
+| Attendance API | [Attendance API Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Attendance_API.md) |
+| Salary API | [Salary API Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Salary_API.md) |
+| Employee API | [Employee API Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Employee_API.md) |
+| Redis Link | [Redis Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/Redis.md) |
+| ScyllaDB Link | [ScyllaDB Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/ScyllaDB.md) |
+| PostgreSQL Link | [PostgreSQL Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/PostgresSQL.md) |
 
 ***
 
-<!-- System Requirements -->
-# System Requirements {#system-requirements}
+# System Requirements
 
 |   System Requirement              |             Minimum                     |
 |-----------------------------------|-----------------------------------------|
@@ -75,10 +69,10 @@ Before you proceed with the setup, make sure you have reviewed the following doc
 | Disk Space                        |                                         |
 | OS Required (Linux Distributions) |                                         |
 
+
 ***
 
-<!-- Runtime Prerequisites -->
-# Runtime Prerequisites {#runtime-prerequisites}
+# Runtime Requirements
 
 Before you initiate the setup, ensure that the following tools are installed with the specified versions:
 
@@ -90,8 +84,7 @@ Before you initiate the setup, ensure that the following tools are installed wit
 
 ***
 
-<!-- Important Ports -->
-# Important Ports {#important-ports}
+# Important Ports
 
 Specify the important ports used by the microservices and their descriptions.
 
@@ -103,42 +96,43 @@ Specify the important ports used by the microservices and their descriptions.
 | 6379                     | Redis port                 |
 | 8080                     | All API ports (Collective)  |
 | 9042                     | Scylla DB port             |
+                     
+
 
 ***
 
-<!-- Architecture -->
-# Architecture {#architecture}
+# Architecture
 
 ![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/57b0df34-d415-4c50-abc2-240add12e423)
 
+
+
 ***
 
-<!-- Error Handling -->
-# Error Handling {#error-handling}
+# Error Handling
 
 Document common errors and their resolutions during the setup and usage of the microservices.
 
 ***
 
-<!-- Conclusion -->
-# Conclusion {#conclusion}
+# Conclusion
 
-...
+
 
 ***
 
-<!-- Contact Information -->
-# Contact Information {#contact-information}
+# Contact Information
+
 
 | Name                 | Email                      |
 | -------------------- | -------------------------- |
 | Shreya Jaiswal       | shreya.jaiswal.snatak@mygurukulam.co |                          
 | Parasharam Desai     |  parasharam.desai.snaatak@mygurukulam.co                          |
 
+
 ***
 
-<!-- Reference -->
-# Reference {#reference}
+# Reference
 
 Include any external sources or references used in the documentation.
 
