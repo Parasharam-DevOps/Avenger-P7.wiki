@@ -1,4 +1,4 @@
-# OT Microservices Full Stack Setup Guide
+<!-- OT Microservices Full Stack Setup Guide -->
 
 | **Author** | **Created On** | **Last Updated** | **Document Version** |
 | ---------- | -------------- | ---------------- | -------------------- |
@@ -7,37 +7,39 @@
 
 ***
 
+<!-- Agenda -->
 # Agenda
 
-### 1. [Introduction](#introduction)
+### 1. <a href="#introduction">Introduction</a>
 
-### 2. [Prerequisites](#prerequisites)
+### 2. <a href="#prerequisites">Prerequisites</a>
 
-### 3. [System Requirements](#system-requirements)
+### 3. <a href="#system-requirements">System Requirements</a>
 
-### 4. [Runtime Prerequisites](#runtime-prerequisites)
+### 4. <a href="#runtime-prerequisites">Runtime Prerequisites</a>
 
-### 5. [Important Ports](#important-ports)
+### 5. <a href="#important-ports">Important Ports</a>
                                                                  
-### 6. [Architecture](#architecture)
+### 6. <a href="#architecture">Architecture</a>
 
-### 7. [Full Stack Setup](#full-stack-setup)
+### 7. <a href="#full-stack-setup">Full Stack Setup</a>
 
-### 8. [Integration With Backend](#integration-with-backend)
+### 8. <a href="#integration-with-backend">Integration With Backend</a>
 
-### 9. [Error Handling](#error-handling)
+### 9. <a href="#error-handling">Error Handling</a>
 
-### 10. [FAQs](#faqs)
+### 10. <a href="#faqs">FAQs</a>
 
-### 11. [Conclusion](#conclusion)
+### 11. <a href="#conclusion">Conclusion</a>
 
-### 12. [Contact Information](#contact-information)
+### 12. <a href="#contact-information">Contact Information</a>
 
-### 13. [Reference](#reference)
+### 13. <a href="#reference">Reference</a>
 
 ***
 
-# Introduction <!-- {#introduction} -->
+<!-- Introduction -->
+# Introduction {#introduction}
 
 "Our OT microservices full stack setup is crafted with a modern and modular architecture, prioritizing scalability and efficiency. The system features dedicated APIs for managing employees (**Employee**), salaries (**Salary**), and attendance(**Attendance**), ensuring precision in workforce-related processes.
 
@@ -47,21 +49,23 @@ This combination of technologies forms the backbone of our microservices, delive
 
 ***
 
+<!-- Prerequisites -->
 # Prerequisites {#prerequisites}
 
 Before you proceed with the setup, make sure you have reviewed the following documentation:
 
 | **APIs/Software** | **Link** |
 | ----------------- | -------- |
-| Attendance API | [Attendance API Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Attendance_API.md) |
-| Salary API | [Salary API Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Salary_API.md) |
-| Employee API | [Employee API Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Employee_API.md) |
-| Redis Link | [Redis Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/Redis.md) |
-| ScyllaDB Link | [ScyllaDB Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/ScyllaDB.md) |
-| PostgreSQL Link | [PostgreSQL Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/PostgresSQL.md) |
+| Attendance API | <a href="https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Attendance_API.md">Attendance API Documentation</a> |
+| Salary API | <a href="https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Salary_API.md">Salary API Documentation</a> |
+| Employee API | <a href="https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Employee_API.md">Employee API Documentation</a> |
+| Redis Link | <a href="https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/Redis.md">Redis Documentation</a> |
+| ScyllaDB Link | <a href="https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/ScyllaDB.md">ScyllaDB Documentation</a> |
+| PostgreSQL Link | <a href="https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/PostgresSQL.md">PostgreSQL Documentation</a> |
 
 ***
 
+<!-- System Requirements -->
 # System Requirements {#system-requirements}
 
 |   System Requirement              |             Minimum                     |
@@ -73,6 +77,7 @@ Before you proceed with the setup, make sure you have reviewed the following doc
 
 ***
 
+<!-- Runtime Prerequisites -->
 # Runtime Prerequisites {#runtime-prerequisites}
 
 Before you initiate the setup, ensure that the following tools are installed with the specified versions:
@@ -85,6 +90,7 @@ Before you initiate the setup, ensure that the following tools are installed wit
 
 ***
 
+<!-- Important Ports -->
 # Important Ports {#important-ports}
 
 Specify the important ports used by the microservices and their descriptions.
@@ -100,24 +106,28 @@ Specify the important ports used by the microservices and their descriptions.
 
 ***
 
+<!-- Architecture -->
 # Architecture {#architecture}
 
 ![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/57b0df34-d415-4c50-abc2-240add12e423)
 
 ***
 
+<!-- Error Handling -->
 # Error Handling {#error-handling}
 
 Document common errors and their resolutions during the setup and usage of the microservices.
 
 ***
 
+<!-- Conclusion -->
 # Conclusion {#conclusion}
 
 ...
 
 ***
 
+<!-- Contact Information -->
 # Contact Information {#contact-information}
 
 | Name                 | Email                      |
@@ -127,6 +137,7 @@ Document common errors and their resolutions during the setup and usage of the m
 
 ***
 
+<!-- Reference -->
 # Reference {#reference}
 
 Include any external sources or references used in the documentation.
