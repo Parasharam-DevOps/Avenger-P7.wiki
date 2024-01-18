@@ -97,7 +97,7 @@ Specify the important ports used by the microservices and their descriptions.
 | 6379                     | Redis port                 |
 | 8080                     | All API ports (Collective)  |
 | 9042                     | Scylla DB port             |
-                       | SSH port                   |
+                     
 
 
 ***
