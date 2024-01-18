@@ -1,4 +1,3 @@
-
 # OT Microservices Full Stack Setup Guide
 
 | **Author** | **Created On** | **Last Updated** | **Document Version** |
@@ -7,37 +6,38 @@
 | **Parasharam Desai** | 14-01-2024 | 17-01-2024 | V1 |
 
 ***
+
 # Agenda
 
-### 1. Introduction
+### 1. [Introduction](#introduction)
 
-### 2. Prerequisites
+### 2. [Prerequisites](#prerequisites)
 
-### 3. System Requirements
+### 3. [System Requirements](#system-requirements)
 
-### 4. Runtime Prerequisites
+### 4. [Runtime Prerequisites](#runtime-prerequisites)
 
-### 5. Important Ports
+### 5. [Important Ports](#important-ports)
                                                                  
-### 6. Architecture
+### 6. [Architecture](#architecture)
 
-### 7. Full Stack Setup
+### 7. [Full Stack Setup](#full-stack-setup)
 
-### 8. Integration With Backend
+### 8. [Integration With Backend](#integration-with-backend)
 
-### 9. Error Handling
+### 9. [Error Handling](#error-handling)
 
-### 10. FAQs
+### 10. [FAQs](#faqs)
 
-### 11. Conclusion
+### 11. [Conclusion](#conclusion)
 
-### 12. Contact Information
+### 12. [Contact Information](#contact-information)
 
-### 13. Reference
+### 13. [Reference](#reference)
 
 ***
 
-# Introduction
+# Introduction {#introduction}
 
 "Our OT microservices full stack setup is crafted with a modern and modular architecture, prioritizing scalability and efficiency. The system features dedicated APIs for managing employees (**Employee**), salaries (**Salary**), and attendance(**Attendance**), ensuring precision in workforce-related processes.
 
@@ -46,7 +46,8 @@ At the heart of our system lies **PostgreSQL**, a reliable database renowned for
 This combination of technologies forms the backbone of our microservices, delivering a solution that meets the demands of various industries, including manufacturing, energy, and utilities."
 
 ***
-# Prerequisites
+
+# Prerequisites {#prerequisites}
 
 Before you proceed with the setup, make sure you have reviewed the following documentation:
 
@@ -61,7 +62,7 @@ Before you proceed with the setup, make sure you have reviewed the following doc
 
 ***
 
-# System Requirements
+# System Requirements {#system-requirements}
 
 |   System Requirement              |             Minimum                     |
 |-----------------------------------|-----------------------------------------|
@@ -70,10 +71,9 @@ Before you proceed with the setup, make sure you have reviewed the following doc
 | Disk Space                        |                                         |
 | OS Required (Linux Distributions) |                                         |
 
-
 ***
 
-# Runtime Requirements
+# Runtime Prerequisites {#runtime-prerequisites}
 
 Before you initiate the setup, ensure that the following tools are installed with the specified versions:
 
@@ -85,7 +85,7 @@ Before you initiate the setup, ensure that the following tools are installed wit
 
 ***
 
-# Important Ports
+# Important Ports {#important-ports}
 
 Specify the important ports used by the microservices and their descriptions.
 
@@ -97,49 +97,37 @@ Specify the important ports used by the microservices and their descriptions.
 | 6379                     | Redis port                 |
 | 8080                     | All API ports (Collective)  |
 | 9042                     | Scylla DB port             |
-                     
-
 
 ***
 
-# Architecture
+# Architecture {#architecture}
 
 ![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/57b0df34-d415-4c50-abc2-240add12e423)
 
-
-
 ***
 
-# Integration With Backend
-
-Explain the integration process of the frontend with the backend services.
-
-***
-
-# Error Handling
+# Error Handling {#error-handling}
 
 Document common errors and their resolutions during the setup and usage of the microservices.
 
 ***
 
-# Conclusion
+# Conclusion {#conclusion}
 
-
+...
 
 ***
 
-# Contact Information
-
+# Contact Information {#contact-information}
 
 | Name                 | Email                      |
 | -------------------- | -------------------------- |
 | Shreya Jaiswal       | shreya.jaiswal.snatak@mygurukulam.co |                          
 | Parasharam Desai     |  parasharam.desai.snaatak@mygurukulam.co                          |
 
-
 ***
 
-# Reference
+# Reference {#reference}
 
 Include any external sources or references used in the documentation.
 
