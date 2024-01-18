@@ -87,13 +87,18 @@ Before you initiate the setup, ensure that the following tools are installed wit
 
 # Important Ports
 
-
+Specify the important ports used by the microservices and their descriptions.
 
 |  Ports                   |          Description       | 
 | ------------------------ |----------------------------|
-|                          |                            |
-|                          |                            |
-|                          |                            |   
+| 22                       | SSH port                   |
+| 3000                     | Default REACTJS port       |
+| 5432                     | PostgreSQL port            |
+| 6379                     | Redis port                 |
+| 8080                     | All API ports (Collective)  |
+| 9042                     | Scylla DB port             |
+                       | SSH port                   |
+
 
 ***
 
