@@ -68,22 +68,31 @@ Before you proceed with the setup, make sure you have reviewed the following doc
 
 ***
 # Dependencies
+# Prerequisites
+
+Before you proceed with the setup, make sure the following dependencies are installed in your setup:
 
 ### Build time Dependency
 
-|          Name            |            Version         |         Description        |
-| ------------------------ |----------------------------|----------------------------|
-|                          |                            |                            |
-|                          |                            |                            |
-|                          |                            |                            |
+|          Name            |            Version         |         Description                   |
+| ------------------------ |----------------------------|---------------------------------------|
+| make                     |                            | Build automation tool                 |
+| npm                      |                            | Node package manager                  |
+
 
 ### Runtime Dependency
 
-|          Name            |            Version         |         Description        |
-| ------------------------ |----------------------------|----------------------------|
-|                          |                            |                            |
-|                          |                            |                            |
-|                          |                            |                            |
+|          Name            |            Version         |         Description                   |
+| ------------------------ |----------------------------|---------------------------------------|
+| ScyllaDB                 |                            | Database for employee API             |
+| migrate                  |                            | Database migration tool               |
+| redis                    |                            | In-memory data store                  |
+| java17                   |                            | Java Development Kit (JDK)            |
+| jq                       |                            | Command-line JSON processor           |
+| pylint                   |                            | Python linting tool                   |
+| postgres                 |                            | Relational database                   |
+| liquibase                |                            | Database schema migration             |
+| poetry                   |                            | Python dependency management         |
 
 
 ***
@@ -92,14 +101,19 @@ Before you proceed with the setup, make sure you have reviewed the following doc
 
 Specify the important ports used by the microservices and their descriptions.
 
-|  Ports                   |          Description       | 
-| ------------------------ |----------------------------|
-| 22                       | SSH port                   |
-| 3000                     | Default REACTJS port       |
-| 5432                     | PostgreSQL port            |
-| 6379                     | Redis port                 |
-| 8080                     | All API ports (Collective)  |
-| 9042                     | Scylla DB port             |
+|Inbound Ports  | Description               |
+|--------|---------------------------|
+| 22     | SSH port                  |
+| 3000   | Default REACTJS port      |
+| 8080   | All API ports (Collective)|
+
+| Outbound Ports  | Description          | 
+|--------|----------------------|
+| 5432   | PostgreSQL port       | 
+| 6379   | Redis port            | 
+| 9042   | Scylla DB port        | 
+| 8080   | All API ports (Collective)| 
+
                      
 
 
