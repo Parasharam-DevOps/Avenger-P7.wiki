@@ -14,7 +14,7 @@
 
 ### 3. System Requirements
 
-### 4. Runtime Prerequisites
+### 4. Dependencies
 
 ### 5. Important Ports
                                                                  
@@ -22,17 +22,13 @@
 
 ### 7. Full Stack Setup
 
-### 8. Integration With Backend
+### 8. Error Handling
 
-### 9. Error Handling
+### 9. Conclusion
 
-### 10. FAQs
+### 10. Contact Information
 
-### 11. Conclusion
-
-### 12. Contact Information
-
-### 13. Reference
+### 11. Reference
 
 ***
 
@@ -71,16 +67,24 @@ Before you proceed with the setup, make sure you have reviewed the following doc
 
 
 ***
+# Dependencies
 
-# Runtime Requirements
+### Build time Dependency
 
-Before you initiate the setup, ensure that the following tools are installed with the specified versions:
+|          Name            |            Version         |         Description        |
+| ------------------------ |----------------------------|----------------------------|
+|                          |                            |                            |
+|                          |                            |                            |
+|                          |                            |                            |
 
-|          Tool            |                Version     | 
-| ------------------------ |----------------------------|
-|                          |                            |
-|                          |                            |
-|                          |                            |
+### Runtime Dependency
+
+|          Name            |            Version         |         Description        |
+| ------------------------ |----------------------------|----------------------------|
+|                          |                            |                            |
+|                          |                            |                            |
+|                          |                            |                            |
+
 
 ***
 
