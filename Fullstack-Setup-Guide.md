@@ -5,30 +5,30 @@
 | **Shreya Jaiswal** | 14-01-2024 | 17-01-2024 | V1 |
 | **Parasharam Desai** | 14-01-2024 | 17-01-2024 | V1 |
 
-***
-# Agenda
+*** 
+# Table Of Content
 
-### 1. Introduction
+### 1. [Introduction](#Introduction)
 
-### 2. Prerequisites
+### 2. [Prerequisites](#Prerequisites)
 
-### 3. System Requirements
+### 3. [System Requirements](#System-Requirements)
 
-### 4. Dependencies
+### 4. [Dependencies](#Dependencies)
 
-### 5. Important Ports
-                                                                 
-### 6. Architecture
+### 5. [Ports](#Ports)                                                                 
 
-### 7. Full Stack Setup
+### 6. [Architecture](#Architecture)
 
-### 8. Error Handling
+### 7. [Full Stack Setup](#Full-Stack-Setup)
 
-### 9. Conclusion
+### 8. [Error Handling](#Error-Handling)
 
-### 10. Contact Information
+### 9. [Conclusion](#Conclusion)
 
-### 11. Reference
+### 10. [Reference](#Reference)
+
+### 11. [Contact Information](#Contact-Information)
 
 ***
 
@@ -47,6 +47,7 @@ Before you proceed with the setup, make sure you have reviewed the following doc
 
 | **APIs/Software** | **Link** |
 | ----------------- | -------- |
+| Frontend | [Frontend Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Frontend.md) |
 | Attendance API | [Attendance API Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Attendance_API.md) |
 | Salary API | [Salary API Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Salary_API.md) |
 | Employee API | [Employee API Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Employee_API.md) |
@@ -68,32 +69,31 @@ Before you proceed with the setup, make sure you have reviewed the following doc
 
 ***
 # Dependencies
-# Prerequisites
-
 Before you proceed with the setup, make sure the following dependencies are installed in your setup:
 
 ### Build time Dependency
 
-|          Name            |            Version         |         Description                   |
-| ------------------------ |----------------------------|---------------------------------------|
-| make                     |                            | Build automation tool                 |
-| npm                      |                            | Node package manager                  |
+|          Name            |             Description               |
+| ------------------------ |---------------------------------------|
+| maven                    |   Build automation tool                 |
+| java17                   |   Java Development Kit (JDK)            |
+| poetry                   |   Python dependency management         |
+| GNU make                 |   Build automation tool                 |
+| npm                      |   Node package manager                  |
 
 
 ### Runtime Dependency
 
-|          Name            |            Version         |         Description                   |
-| ------------------------ |----------------------------|---------------------------------------|
-| ScyllaDB                 |                            | Database for employee API             |
-| migrate                  |                            | Database migration tool               |
-| redis                    |                            | In-memory data store                  |
-| java17                   |                            | Java Development Kit (JDK)            |
-| jq                       |                            | Command-line JSON processor           |
-| pylint                   |                            | Python linting tool                   |
-| postgres                 |                            | Relational database                   |
-| liquibase                |                            | Database schema migration             |
-| poetry                   |                            | Python dependency management         |
-
+|          Name            |          Description                  |
+| ------------------------ |---------------------------------------|
+| ScyllaDB                 |    Database for employee API            |
+| redis                    |   In-memory data store                  |
+| postgres                 |   Relational database                   |
+| liquibase                |   Database schema migration             |
+| migrate                  |   Database migration tool               |
+| jq                       |   Command-line JSON processor           |
+| pylint                   |   Python linting tool                   |
+| Node.js                  | JavaScript runtime for scalable network applications using Chrome's V8 engine. |
 
 ***
 
@@ -135,17 +135,12 @@ Document common errors and their resolutions during the setup and usage of the m
 
 # Conclusion
 
+In conclusion, the OT Microservices Full Stack Setup provides a modern and modular architecture that emphasizes scalability and efficiency. With dedicated APIs for employee management, salary processing, and attendance tracking, the system ensures precision in workforce-related processes.
+
+The combination of robust databases such as PostgreSQL for structured data, ScyllaDB for efficient handling of large datasets, and Redis as an in-memory data store forms the backbone of our microservices. 
 
 
-***
 
-# Contact Information
-
-
-| Name                 | Email                      |
-| -------------------- | -------------------------- |
-| Shreya Jaiswal       | shreya.jaiswal.snatak@mygurukulam.co |                          
-| Parasharam Desai     |  parasharam.desai.snaatak@mygurukulam.co                          |
 
 
 ***
@@ -159,3 +154,13 @@ Include any external sources or references used in the documentation.
 | Source 1             | Description 1              |
 | Source 2             | Description 2              |
 | Source 3             | Description 3              |
+***
+
+# Contact Information
+
+
+| Name                 | Email                      |
+| -------------------- | -------------------------- |
+| Shreya Jaiswal       | shreya.jaiswal.snatak@mygurukulam.co |                          
+| Parasharam Desai     |  parasharam.desai.snaatak@mygurukulam.co                          |
+
