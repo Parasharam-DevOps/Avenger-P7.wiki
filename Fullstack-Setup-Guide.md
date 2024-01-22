@@ -71,7 +71,9 @@ By carefully following these guides, you'll be ready to set up our microservices
 
 
 ***
+
 # Dependencies
+
 Assuming you've followed the prerequisite documentation steps, the required dependencies for the setup should already be installed. However, for clarity, here's a recap of the dependencies:
 
 ### Build time Dependency
@@ -117,22 +119,13 @@ Specify the important ports used by the microservices and their descriptions.
 | 9042   | Scylla DB port        | 
 | 8080   | All API ports (Collective)| 
 
-                     
-
-
+                    
 ***
 
 # Architecture
 
 ![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/57b0df34-d415-4c50-abc2-240add12e423)
 
-
-
-***
-
-# Error Handling
-
-Document common errors and their resolutions during the setup and usage of the microservices.
 
 ***
 
@@ -143,21 +136,20 @@ In conclusion, the OT Microservices Full Stack Setup provides a modern and modul
 The combination of robust databases such as PostgreSQL for structured data, ScyllaDB for efficient handling of large datasets, and Redis as an in-memory data store forms the backbone of our microservices. 
 
 
-
-
-
 ***
 
 # Reference
 
-Include any external sources or references used in the documentation.
-
 | Source               | Description                |
 | -------------------- | -------------------------- |
-| Source 1             | Description 1              |
-| Source 2             | Description 2              |
-| Source 3             | Description 3              |
-***
+| [Frontend Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Frontend.md)            | Fronend Setup Documentation |
+| [Attendence_API Documentation]( https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Attendance_API.md)            | Attendence_Api Setup Documentation |
+| [Employee_API Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Employee_API.md)            | Employee_API Setup Documentation |
+| [Salary_API Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Application/Salary_API.md) | Salary_API Setup Documentation |
+| [PostgreSQL Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/PostgresSQL.md) | PostgreSQL Setup Documentation |
+| [Redis Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/Redis.md) | Redis Setup Documentation |
+| [ScyllaDB Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/ScyllaDB.md) | SycllaDB Setup Documentation |
+
 
 # Contact Information
 
