@@ -8,27 +8,25 @@
 *** 
 # Table Of Content
 
-### 1. [Introduction](#Introduction)
+### 01. [Introduction](#Introduction)
 
-### 2. [Prerequisites](#Prerequisites)
+### 02. [Prerequisites](#Prerequisites)
 
-### 3. [System Requirements](#System-Requirements)
+### 03. [System Requirements](#System-Requirements)
 
-### 4. [Dependencies](#Dependencies)
+### 04. [Dependencies](#Dependencies)
 
-### 5. [Ports](#Ports)                                                                 
+### 05. [Ports](#Ports)                                                                 
 
-### 6. [Architecture](#Architecture)
+### 06. [Architecture](#Architecture)
 
-### 7. [Full Stack Setup](#Full-Stack-Setup)
+### 07. [Full Stack Setup](#Full-Stack-Setup)
 
-### 8. [Error Handling](#Error-Handling)
+### 08. [Conclusion](#Conclusion)
 
-### 9. [Conclusion](#Conclusion)
+### 09. [Reference](#Reference)
 
-### 10. [Reference](#Reference)
-
-### 11. [Contact Information](#Contact-Information)
+### 10. [Contact Information](#Contact-Information)
 
 ***
 
