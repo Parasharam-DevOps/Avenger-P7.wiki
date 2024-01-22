@@ -43,7 +43,7 @@ This combination of technologies forms the backbone of our microservices, delive
 ***
 # Prerequisites
 
-Before you proceed with the setup, make sure you have reviewed the following documentation:
+Before initiating the setup process, it is crucial to thoroughly review the following documentation and ensure the installation of all dependencies in a systematic manner. This step-by-step approach guarantees a smooth setup of our OT microservices full stack:
 
 | **APIs/Software** | **Link** |
 | ----------------- | -------- |
@@ -55,21 +55,24 @@ Before you proceed with the setup, make sure you have reviewed the following doc
 | ScyllaDB Link | [ScyllaDB Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/ScyllaDB.md) |
 | PostgreSQL Link | [PostgreSQL Documentation](https://github.com/avengers-p7/Documentation/blob/main/OT%20Micro%20Services/Software/PostgresSQL.md) |
 
+By carefully following these guides, you'll be ready to set up our microservices system accurately.
+
+
 ***
 
 # System Requirements
 
 |   System Requirement              |             Minimum                     |
 |-----------------------------------|-----------------------------------------|
-| Processor/Instance Type           |                                         | 
-| RAM                               |                                         |
-| Disk Space                        |                                         |
-| OS Required (Linux Distributions) |                                         |
+| Instance Type                     |             t2.large                    | 
+| RAM                               |               8GB                       |
+| Disk Space                        |              30GB                       |
+| OS Required (Linux Distributions) |          Ubuntu 22.04 LTS, Debian       |
 
 
 ***
 # Dependencies
-Before you proceed with the setup, make sure the following dependencies are installed in your setup:
+Assuming you've followed the prerequisite documentation steps, the required dependencies for the setup should already be installed. However, for clarity, here's a recap of the dependencies:
 
 ### Build time Dependency
 
