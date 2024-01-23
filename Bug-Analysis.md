@@ -33,7 +33,7 @@ This document provides a detailed analysis of bugs, focusing on the importance o
 
 In software development, a **'bug'** refers to an error, flaw, or unexpected behavior in a software application. Bugs can manifest in various forms, such as incorrect output, system crashes, or unexpected behavior. The goal of bug analysis is to identify, categorize, and understand these issues to facilitate effective resolution.
 
-![Bug Image](https://example.com/path/to/bug-image)
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/7e0ebcf8-81ea-4db1-991e-56fe1afe0709)
 
 ***
 
@@ -74,7 +74,7 @@ There are several types of bugs that can impact software development, each with 
 
 ## Different Tools for Bug Analysis
 
-There are various tools available for bug analysis in software development. Some popular ones include:
+There are various tools available for bug analysis in software development. Here's a list of popular ones:
 
 | #   | Tool                     | Open Source | Features                                                                                                                                                                                                                                                                                                                  |
 | --- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -92,17 +92,21 @@ There are various tools available for bug analysis in software development. Some
 | 12  | **FogBugz**              | No           | - Web-based bug tracking system referring to defects as 'cases'<br>- Milestone tracking for evaluating progress<br>- Simple to use and reasonably priced                                                                                                                                                                |
 | 13  | **IBM Rational ClearQuest** | No        | - Client-server based web application for defect management<br>- Integration with various automation tools<br>- Customizable and commercial with a free trial available                                                                                                                                               |
 | 14  | **Lighthouse**           | No           | - Web-based issue tracker compatible with mobile devices<br>- Organized with features like activity stream, milestones, etc.<br>- Commercial product with a free trial                                                                                                                                               |
-| 15  | **The Bug Genie**        | Yes          | - Complete project management and issue tracking tool<br>- Defect management as one aspect<br>- Integration with SCM systems, project creation, and handling features<br>- Support for Agile projects<br>- Commercial product with a free trial available                                                                    |
+| 15  | **The Bug Genie**        | Yes          | - Complete project management and issue tracking tool<br>- Defect management as one aspect<br>- Integration with SCM systems, project creation, and handling features<br>- Support for Agile projects<br>- Commercial product with a free trial available   
+                                                                 |
+
 ***
 
 ## Bug Analysis Advantages
 
-There are many advantages to conducting thorough bug analysis, including the following:
+| #   | Advantage                       | Description                                                                                                                                                                                            |
+| --- | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1   | **Improved Software Quality**   | Regular bug analysis contributes to improved software quality, ensuring that the software meets its functional and non-functional requirements, reducing the likelihood of defects and failures.         |
+| 2   | **Cost Savings**                | Identifying and addressing bugs early in the development cycle leads to cost savings, as it is typically more expensive to fix issues in later stages of development.                                      |
+| 3   | **Enhanced Security**           | Thorough bug analysis helps uncover potential security vulnerabilities, allowing developers to implement appropriate countermeasures to enhance the overall security of the software.                 |
+| 4   | **Faster Development**          | Catching and fixing bugs early enables developers to focus on implementing new features rather than spending time fixing existing issues, contributing to faster and more efficient development. |
 
-- **Improved software quality:** Regular bug analysis helps ensure software meets its functional and non-functional requirements, reducing the likelihood of defects and failures.
-- **Cost savings:** Identifying and addressing bugs early in the development cycle reduces the cost of fixing them, as it's typically more expensive to fix issues in later stages.
-- **Enhanced security:** Thorough bug analysis helps uncover potential security vulnerabilities, enabling developers to implement appropriate countermeasures.
-- **Faster development:** By catching and fixing bugs early, developers can focus on implementing new features rather than fixing existing issues.
+
 ***
 
 ## Proof of Concept (POC)
@@ -148,7 +152,4 @@ Bug analysis is a fundamental aspect of software development that contributes to
 |---------------------------------------------------------|-----------------------------------------------|
 | [What is Bug in Software Development](https://www.bacareers.in/what-is-bug-in-software-development/) | Understand the concept of bugs in software development. |
 | [Bug Tracking Software](https://www.softwaretestinghelp.com/popular-bug-tracking-software/) | Explore a list of popular bug tracking software. |
-| Best practices for bug tracking and management | Learn the best practices for effective bug tracking and management. |
-| [Resource 1 Link]                                  | Additional Resource 1 |
-| [Resource 2 Link]                                  | Additional Resource 2 |
-| [Resource 3 Link]                                  | Additional Resource 3 |
+| [Best practices for bug tracking and management](https://www.bacareers.in/what-is-bug-in-software-development/) | Understand the concept of bugs in software development. |
