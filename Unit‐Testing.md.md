@@ -50,36 +50,24 @@ Unit testing offers several benefits, including:
 ## Different Tools for Unit Testing
 
 There are various unit testing frameworks available for different programming languages. Some popular ones include:
+
 # Comparison of Unit Testing Tools
+| #   | Tool                           | Official Link                                    | Automated Testing | Manual Testing | Integration Testing | Open Source | Supported Languages | Description                                                                                       |
+| --- | ------------------------------ | ------------------------------------------------- | ----------------- | --------------- | -------------------- | ----------- | -------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| 1   | JUnit                          | [JUnit](https://junit.org/junit5/)               | Yes               | No              | No                 | Yes         | Java                 | Open-source, widely used for Java, supports TDD.                                                                           |
+| 2   | TestNG                         | [TestNG](https://testng.org/doc/index.html)      | Yes               | No              | No                 | Yes         | Java                 | Flexible, parallel testing, highly configurable.                                                                  |
+| 3   | NUnit                          | [NUnit](https://nunit.org/)                      | Yes               | No              | No                 | Yes         | .NET (C#, F#)       | Popular for .NET, supports data-driven tests.                                                                            |
+| 4   | Unity Test Tools                | [Unity Test Tools](https://docs.unity3d.com/560/Documentation/Manual/testing-editortestsrunner.html) | Yes               | Yes             | Yes                | No          | C#, UnityScript (JavaScript) | Essential for Unity game development, supports various test types.                                                        |
+| 5   | Microsoft Unit Testing Framework | [Microsoft Unit Testing Framework](https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-dotnet-test) | Yes            | Yes             | Yes                | No          | .NET (C#, F#)       | Integrated with Visual Studio, suitable for .NET development, supports data-driven testing.                                |
+| 6   | HtmlUnit                       | [HtmlUnit](http://htmlunit.sourceforge.net/)    | Yes               | No              | No                 | Yes         | Java                 | GUI-less, supports JavaScript, commonly used with JUnit and TestNG for testing web applications.                  |
+| 7   | Parasoft                       | [Parasoft](https://www.parasoft.com/solutions/unit-testing/) | Yes               | Yes             | Yes                | No          | C, C++               | Proprietary tool for C and C++, offers static and dynamic analysis, comprehensive testing for large codebases.           |
+| 8   | Cantata                        | [Cantata](https://www.cantata-testing.com/)     | Yes               | Yes             | Yes                | No          | C, C++               | Commercial testing framework, advanced productivity, widely used for unit and integration testing.        |
+| 9   | Karma                          | [Karma](https://karma-runner.github.io/)        | Yes               | No              | Yes                | Yes         | JavaScript           | Open-source, runs tests on real devices, supports easy debugging and CI/CD integration.                    |
+| 10  | Typemock Isolator               | [Typemock](https://www.typemock.com/)            | Yes               | No              | No                 | Yes         | C, C++               | Open-source, reduces time consumption for bug fixing, simple API, high code coverage, mainly for Windows.                |
+| 11  | unittest                | [unittest](https://docs.python.org/3/library/unittest.html) | Yes             | Yes             | No                 | Yes         | Python               | Standard library module for testing in Python, verbose but comes with the standard Python installation, suitable for getting started. |
+| 12  | pytest                | [pytest](https://docs.pytest.org/en/latest/)    | Yes               | Yes             | No                 | Yes         | Python               | Third-party library, concise syntax, user-friendly, good command-line support, extensible with plugins.        |
+| 13  | nose                   | [nose](https://nose.readthedocs.io/en/latest/)   | Yes               | Yes             | No                 | Yes         | Python               | Third-party library, good command-line support, integrates well with other Python tools, slightly different syntax. |
 
-| Tool                           | Description                                                                                                                                                         | Official Link                                             | Languages                    |
-|--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|------------------------------|
-| **JUnit**                       | Open-source unit testing framework for Java. Supports annotation-based test identification, assertions, and test runners.                                           | [JUnit](https://junit.org/junit5/)                         | Java                         |
-| **TestNG**                      | Open-source automation testing framework for Java. Influenced by JUnit and NUnit, supports parameterized and data-driven testing.                                     | [TestNG](https://testng.org/doc/index.html)               | Java                         |
-| **NUnit**                       | Unit testing framework for .NET platform. Allows manual test script writing. Supports data-driven tests and parallel execution.                                       | [NUnit](https://nunit.org/)                                | .NET (C#)                    |
-| **Mocha**                       | Open-source JavaScript testing framework for Node.js. Provides flexible reporting, test coverage reports, and browser support.                                          | [Mocha](https://mochajs.org/)                             | JavaScript (Node.js)         |
-| **Jasmine**                     | JavaScript unit testing framework using behavior-driven testing. Supports asynchronous specifications and runs on JavaScript platforms.                               | [Jasmine](https://jasmine.github.io/)                    | JavaScript                   |
-| **Unity Test Tools**            | Free framework for creating and executing automated tests in Unity. Comprises Unit Tests, Integration Tests, and Assertion Components.                                  | [Unity Test Tools](https://docs.unity3d.com/560/Documentation/Manual/testing-editortestsrunner.html)                   | C# (Unity)                   |
-| **Microsoft Unit Testing Framework** | Proprietary framework for testing in Visual Studio. Supports data-driven testing using elements, methods, and attributes.                                          | [Microsoft Unit Testing Framework](https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-dotnet-test)  | .NET (C#)                    |
-| **HtmlUnit**                    | Open-source Java library with a GUI-less browser for testing web applications. Supports JavaScript, forms, links, tables, etc.                                      | [HtmlUnit](http://htmlunit.sourceforge.net/)             | Java                         |
-| **Parasoft**                    | Proprietary tool suite for static and dynamic analysis and testing in C and C++. Provides static code analysis and runtime error detection.                              | [Parasoft](https://www.parasoft.com/solutions/unit-testing/) | C, C++                       |
-| **Cantata**                     | Commercial framework for unit and integration testing in C and C++. Provides a reusable harness and supports robustness testing for large data sets.                  | [Cantata](https://www.cantata-testing.com/)             | C, C++                       |
-
-
-
-***
-
-## Comparison of Unit Testing Tools
-
-Comparing unit testing tools can be subjective, as the best choice depends on the specific requirements and constraints of a project. However, some factors to consider when comparing tools include:
-
-- Language support
-- Ease of use
-- Integration with development environments
-- Test runner performance
-- Assertion capabilities
-- Support for test organization and discovery
-***
 
 ## Unit Testing Advantages
 
