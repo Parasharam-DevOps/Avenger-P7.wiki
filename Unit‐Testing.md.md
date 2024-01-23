@@ -1,0 +1,154 @@
+# Comprehensive Guide to Unit Testing in Software Development
+
+| **Author** | **Created On** | **Last Updated** | **Document Version** |
+| ---------- | -------------- | ---------------- | -------------------- |
+| **Parasharam Desai** | 23-01-2024 | 23-01-2024 | V1 |
+
+***
+
+# Table of Contents
+
+01. [Introduction](#introduction)
+02. [What is Unit & Unit Testing?](#what-is-unit--unit-testing)
+03. [Why is Unit Testing Important?](#why-is-unit-testing-important)
+04. [Different Tools for Unit Testing](#different-tools-for-unit-testing)
+05. [Comparison of Unit Testing Tools](#comparison-of-unit-testing-tools)
+06. [Unit Testing Advantages](#unit-testing-advantages)
+07. [Unit Testing Disadvantages](#unit-testing-disadvantages)
+08. [Proof of Concept (POC)](#proof-of-concept-poc)
+09. [Best Practices for Unit Testing](#best-practices-for-unit-testing)
+10. [Recommendation/Conclusion](#recommendationconclusion)
+11. [Contact Information](#contact-information)
+12. [Resources and References](#resources-and-references)
+
+***
+# Introduction
+
+Welcome to the documentation on Unit and Unit Testing in Software Development. This guide aims to provide a comprehensive understanding of the concepts surrounding unit testing within a software application.
+
+***
+
+## What is Unit & Unit Testing?
+
+In unit testing, a **'unit'** refers to the smallest testable part of a software program, such as a function or method. A **module,** which is nothing but a single unit of software, can also be considered a 'unit.' The goal of unit testing is to test each unit, including modules, in isolation to ensure they work as intended before integrating them into the larger system.
+
+**Unit testing** is a type of software testing where individual units or components of a software application are tested to ensure they meet their design and behavior requirements. These units can be functions, methods, or classes, and they are tested in isolation, without any dependencies on external components.
+
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/cdfe8356-c6ea-407f-800a-01063a1d21b4)
+***
+
+## Why is Unit Testing important?
+
+Unit testing offers several benefits, including:
+
+- **Early bug detection:** Testing individual units helps identify issues early in the development cycle, reducing the overall cost of fixing bugs.
+- **Improved code quality:** Unit tests ensure that each unit functions as expected, leading to a more robust and reliable codebase.
+- **Faster development:** Unit tests provide a safety net for developers, allowing them to refactor and improve the codebase with confidence.
+- **Better collaboration:** Unit tests help developers understand the expected behavior of individual units, making it easier for teams to collaborate and maintain the codebase.
+
+***
+## Different Tools for Unit Testing
+
+There are various unit testing frameworks available for different programming languages. Some popular ones include:
+# Comparison of Unit Testing Tools
+
+| Tool                           | Description                                                                                                                                                         | Official Link                                             | Languages                    |
+|--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|------------------------------|
+| **JUnit**                       | Open-source unit testing framework for Java. Supports annotation-based test identification, assertions, and test runners.                                           | [JUnit](https://junit.org/junit5/)                         | Java                         |
+| **TestNG**                      | Open-source automation testing framework for Java. Influenced by JUnit and NUnit, supports parameterized and data-driven testing.                                     | [TestNG](https://testng.org/doc/index.html)               | Java                         |
+| **NUnit**                       | Unit testing framework for .NET platform. Allows manual test script writing. Supports data-driven tests and parallel execution.                                       | [NUnit](https://nunit.org/)                                | .NET (C#)                    |
+| **Mocha**                       | Open-source JavaScript testing framework for Node.js. Provides flexible reporting, test coverage reports, and browser support.                                          | [Mocha](https://mochajs.org/)                             | JavaScript (Node.js)         |
+| **Jasmine**                     | JavaScript unit testing framework using behavior-driven testing. Supports asynchronous specifications and runs on JavaScript platforms.                               | [Jasmine](https://jasmine.github.io/)                    | JavaScript                   |
+| **Unity Test Tools**            | Free framework for creating and executing automated tests in Unity. Comprises Unit Tests, Integration Tests, and Assertion Components.                                  | [Unity Test Tools](https://docs.unity3d.com/560/Documentation/Manual/testing-editortestsrunner.html)                   | C# (Unity)                   |
+| **Microsoft Unit Testing Framework** | Proprietary framework for testing in Visual Studio. Supports data-driven testing using elements, methods, and attributes.                                          | [Microsoft Unit Testing Framework](https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-dotnet-test)  | .NET (C#)                    |
+| **HtmlUnit**                    | Open-source Java library with a GUI-less browser for testing web applications. Supports JavaScript, forms, links, tables, etc.                                      | [HtmlUnit](http://htmlunit.sourceforge.net/)             | Java                         |
+| **Parasoft**                    | Proprietary tool suite for static and dynamic analysis and testing in C and C++. Provides static code analysis and runtime error detection.                              | [Parasoft](https://www.parasoft.com/solutions/unit-testing/) | C, C++                       |
+| **Cantata**                     | Commercial framework for unit and integration testing in C and C++. Provides a reusable harness and supports robustness testing for large data sets.                  | [Cantata](https://www.cantata-testing.com/)             | C, C++                       |
+
+
+
+***
+
+## Comparison of Unit Testing Tools
+
+Comparing unit testing tools can be subjective, as the best choice depends on the specific requirements and constraints of a project. However, some factors to consider when comparing tools include:
+
+- Language support
+- Ease of use
+- Integration with development environments
+- Test runner performance
+- Assertion capabilities
+- Support for test organization and discovery
+***
+
+## Unit Testing Advantages
+
+There are many advantages to unit testing, including the following:
+
+- The earlier a problem is identified, the fewer compound errors occur.
+- Fixing problems early is usually cheaper than fixing them later in development.
+- Easier debugging processes.
+- Developers can quickly make changes to the codebase.
+- Developers can reuse code and migrate it to new projects.
+
+***
+
+## Unit Testing Disadvantages
+
+While unit testing is integral to any software development and testing strategy, there are some aspects to be aware of. Disadvantages to unit testing include the following:
+
+- Tests will not uncover every bug.
+- Unit tests only test sets of data and its functionality -- it will not catch errors in integration.
+- More lines of test code may need to be written to test one line of code -- creating a potential time investment.
+- Developers may have to learn new skills to implement unit testing correctly; for example, having to learn how to use specific automated software tools.
+
+***
+
+## Proof of Concept (POC)
+
+To create a proof of concept for unit testing, you can follow these steps:
+
+1. Choose a unit testing framework for your programming language.
+2. Write a simple function or method to test.
+3. Write a corresponding unit test to verify the function's behavior.
+4. Run the test and observe the results.
+5. Refactor the function and re-run the test to ensure the changes didn't break the functionality.
+
+***
+
+## Best Practices for Unit Testing
+
+- Write tests before implementing the corresponding functionality (Test-Driven Development).
+- Keep tests simple, isolated, and focused on a single unit.
+- Write tests that are easy to understand and maintain.
+- Ensure tests are independent and don't rely on external state.
+- Use test doubles (mocks, stubs, and fakes) to isolate units from external dependencies.
+- Aim for high test coverage, but don't sacrifice test quality for quantity.
+- Continuously maintain and update tests as the codebase evolves.
+
+***
+
+## Recommendation/Conclusion
+
+Unit testing is a crucial practice for building high-quality, maintainable software. By following best practices and using appropriate tools, developers can ensure their codebase is robust, reliable, and easy to maintain.
+
+***
+
+## Contact Information
+
+|    Name                                   | Email Address                    |
+|-------------------------------------------|----------------------------------|
+| **[Parasharam Desai](https://github.com/Parasharam-Desai)** | parasharam.desai.snaatak@mygurukulam.co |
+
+***
+
+## Resources and References
+
+| **Source**                                              | **Description**                               |
+|---------------------------------------------------------|-----------------------------------------------|
+| Advantage & disadvantage                                | [Definition of Unit Testing](https://www.techtarget.com/searchsoftwarequality/definition/unit-testing) |
+| what is unit                                             | [What Exactly Is a Unit in Unit Testing?](https://www.blinkingcaret.com/2016/04/27/what-exactly-is-a-unit-in-unit-testing/) |
+| what is unit testing                                     | [YouTube Video: What is Unit Testing?](https://www.youtube.com/watch?v=So0gxfFGmLs) |
+| Unit Testing Best Practices                              | [Unit Testing Best Practices](https://www.softwaretestinghelp.com/unit-testing-best-practices/) |
+| Unit Testing Tools Comparison                            | [Unit Testing Tools Comparison](https://www.softwaretestinghelp.com/unit-testing-tools/) |
+
