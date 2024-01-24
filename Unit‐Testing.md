@@ -97,6 +97,40 @@ While unit testing is integral to any software development and testing strategy,
 To create a proof of concept for unit testing, you can follow these steps:
 
 1. Choose a unit testing framework for your programming language.
+Testing Framework JUNIT
+Java unit testing is often facilitated by testing frameworks, with JUnit being one of the most popular choices. These frameworks provide a structured and organized way to write and execute unit tests. Some other frameworks like TestNG and Mockito are also commonly used in Java unit testing.
+
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/bff1c7f8-50d8-49e6-94af-073b066dd5c3)
+salary-api/src/test/java/com/opstree/microservice/salary
+
+/root/snaatak-P7/salary-api/pom.xml
+
+mvn version
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/e4437f15-a559-43a4-9367-eb7aecca1f78)
+
+jdk-ver
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/4c12c52e-dcba-48bd-aa1f-94a94c42dfdf)
+
+junit
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/52947b33-cef9-42c7-970c-3e39a862f4a7)
+
+mvn dependencies
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/6bced278-8a21-4959-89ed-7596ead60bd8)
+
+uncomment 
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/76800f61-50ac-4ba7-99f2-13058980cdb2)
+
+change 3.0.0
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/090207f8-7a0a-4cd8-ace0-fe47aaecb1c7)
+
+junit runtime
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/7bd0ec27-bffe-48c2-ac85-8f4a93bbfe75)
+
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/53847503-a743-4fa3-ae59-d42d5ac4d6dc)
+
+
+Prerequisites
+
 2. Write a simple function or method to test.
 3. Write a corresponding unit test to verify the function's behavior.
 4. Run the test and observe the results.
