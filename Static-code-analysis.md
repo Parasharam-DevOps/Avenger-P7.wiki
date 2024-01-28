@@ -34,6 +34,8 @@ This document provides a detailed analysis of bugs, focusing on the importance o
 
 Static code analysis is a software testing method where source code is systematically examined for potential issues, vulnerabilities, and adherence to coding standards. This analysis is performed without executing the program, allowing for early identification and rectification of coding errors, security vulnerabilities, and other code quality issues. The primary goals include improving code quality, enhancing maintainability, and ensuring compliance with coding standards. This proactive approach helps developers produce more robust and reliable software by addressing potential issues during the development phase, minimizing the likelihood of problems arising after deployment.
 
+![image](https://github.com/Parasharam-DevOps/Avenger-P7/assets/132131379/35d762ae-aeac-47fa-8308-debd0b5b963d)
+
 
 ***
 
